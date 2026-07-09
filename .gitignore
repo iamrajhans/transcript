@@ -14,5 +14,9 @@ venv/
 # Pipeline outputs (regenerated)
 data/processed/
 
+# Build
+build/
+dist/
+
 # Env
 .env

@@ -1,0 +1,9 @@
+services:
+  pipeline:
+    build: .
+    image: transcript-intelligence
+    # Mount outputs back to the host so reports/ and data/processed/ persist.
+    volumes:
+      - ./reports:/app/reports
+      - ./data:/app/data
+    command: ["python", "-m", "transcript_intelligence", "run", "--force"]
